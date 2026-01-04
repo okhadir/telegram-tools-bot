@@ -1,0 +1,14 @@
+{
+  "nmap": {
+    "description": "أداة لفحص الشبكة ومعرفة الأجهزة المتصلة والمنافذ المفتوحة.",
+    "install": "pkg install nmap"
+  },
+  "theHarvester": {
+    "description": "أداة OSINT لجمع الإيميلات والدومينات من المصادر العامة.",
+    "install": "pip install theHarvester"
+  },
+  "sqlmap": {
+    "description": "أداة لاختبار ثغرات SQL بشكل قانوني.",
+    "install": "pip install sqlmap"
+  }
+}

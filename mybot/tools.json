@@ -1,0 +1,14 @@
+{
+  "nmap": {
+    "title": "🔍 nmap",
+    "desc": "فحص الشبكات والبورتات",
+    "install": "pkg install nmap -y",
+    "example": "nmap localhost"
+  },
+"netcat":{
+    "nom":"netcat",
+     "deck":"TCP/UDPإتصال",
+      "installe":"pkg installe netcat_open",
+       "example":"nc_1 4444"
+  }
+}
